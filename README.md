@@ -1,7 +1,7 @@
 ## Olá! Eu sou o Pedro.👋
 
 ### Saiba mais sobre mim ⬇️⬇️
-https://pbcz1k4.github.io/sitePedro/
+https://pbcz1k4.github.io/
 
 Currently i'm studying Computer Engineering .
 ###### Current Studying

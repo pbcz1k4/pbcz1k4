@@ -7,7 +7,7 @@
 
 <!-- Typing animation -->
 <a href="https://pbcz1k4.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=720&lines=Olá!+Eu+sou+o+Pedro+%F0%9F%91%8B;Estudante+de+Engenharia+da+Computação;Apaixonado+por+Tecnologia+%26+Suporte+de+TI;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=720&lines=Olá!+Eu+sou+o+Pedro+%F0%9F%91%8B;Formado+em+Engenharia+da+Computação;Apaixonado+por+Tecnologia+%26+Suporte+de+TI;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="typing"/>
 </a>
 
 <!-- Visitor counter + Followers -->
@@ -28,7 +28,7 @@ const pedro = {
   nome: "Pedro Borges Casaroti",
   cidade: "Ribeirão Preto, SP 🇧🇷",
   curso: "Engenharia da Computação @ UNAERP",
-  periodo: "9º (cursando)",
+  status: "concluído (2026)",
   trabalho: "Estagiário — Federal Crédito",
   experiencia: ["Suporte de TI", "CRM", "Desenvolvimento Web"],
   aprendendo: ["React", "JavaScript", "Java", "C"],

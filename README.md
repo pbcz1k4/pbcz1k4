@@ -38,7 +38,7 @@ const pedro = {
 ```
 
 🎯 Atualmente estagiando na **Federal Crédito** • Antes: **CODERP** (2 anos de suporte técnico em órgãos públicos) e **JoinAds** (CRM Kommo)  
-🌱 Estudando desenvolvimento web e aprofundando conhecimentos em **React** e **Java**  
+🌱 TCC **SafeCrédito** defendido (React + FastAPI) • Estudando desenvolvimento web, **React**, **Python** e **Java**  
 💼 Aberto a oportunidades em **TI**, **desenvolvimento** e **suporte técnico**  
 📫 Como falar comigo: **pedroborgespedro176@gmail.com**
 
@@ -96,6 +96,26 @@ const pedro = {
 ---
 
 ## 🚀 Projetos em destaque
+
+### 🎓 SafeCrédito — Análise preventiva do consignado (TCC defendido · UNAERP 2026)
+
+Sistema de apoio à decisão que ajuda aposentados e pensionistas do INSS a avaliar uma nova proposta de empréstimo consignado **antes** de contratar. Lê automaticamente o extrato HISCON (PDF), calcula o comprometimento da renda e classifica o risco de endividamento em quatro faixas, explicando os motivos em linguagem simples.
+
+- 📄 Extração automática de PDF (renda, empréstimos e cartões consignados)
+- ⚖️ Motor de regras explicável e parametrizado
+- 🔒 Privacidade por design (LGPD): nenhum dado é armazenado
+- ✅ 1.379 testes automatizados · validação com 5 especialistas
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+👉 **[Demonstração ao vivo](https://safecredito.onrender.com/)** · código em repositório privado
+
+### Outros projetos
 
 <div align="center">
 
